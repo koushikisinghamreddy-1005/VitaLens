@@ -2,7 +2,7 @@
 import { GoogleGenAI, Type, Modality } from "@google/genai";
 import { ScanType, ScanResult, Language, User } from "../types";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: process.env.API_KEY || '' });
 
 let currentSource: AudioBufferSourceNode | null = null;
 let audioContext: AudioContext | null = null;
@@ -47,9 +47,19 @@ export const analyzeHealthImage = async (
   };
   const targetLang = langMap[lang];
 
+  let taskDescription = "";
+  if (type === 'meal') {
+    taskDescription = "Analyze this image of a meal. Identify items, estimate weights, and provide nutritional breakdown.";
+  } else if (type === 'label') {
+    taskDescription = "Analyze this nutrition label. Extract ingredients, check for additives, and evaluate healthiness based on the user's profile.";
+  } else {
+    taskDescription = "This is a product barcode or packaging. Identify the product and provide nutritional information if visible.";
+  }
+
   const systemInstruction = `You are a professional nutrition expert.
+  Task: ${taskDescription}
+  
   CRITICAL: You MUST provide all text values in ${targetLang.toUpperCase()} script.
-  - DO NOT use English for ingredient names or analysis results.
   - Translate "summary", "title", "micronutrients", "identifiedItems", "healthyImprovements", and "portionGuidance" fully into ${targetLang}.
   
   User Profile:
@@ -62,7 +72,7 @@ export const analyzeHealthImage = async (
     contents: {
       parts: [
         { inlineData: { mimeType: "image/jpeg", data: base64Image } },
-        { text: `${systemInstruction}\nReturn the health analysis JSON now with all values in ${targetLang}.` }
+        { text: `${systemInstruction}\nReturn the analysis as a JSON object strictly following the required schema.` }
       ]
     },
     config: {
@@ -135,10 +145,10 @@ export const playSpeech = async (text: string, lang: Language, onEnd?: () => voi
       en: "English", es: "Spanish", hi: "Hindi", fr: "French", de: "German", te: "Telugu"
     };
 
-    const ttsAi = new GoogleGenAI({ apiKey: process.env.API_KEY });
+    const ttsAi = new GoogleGenAI({ apiKey: process.env.API_KEY || '' });
     const response = await ttsAi.models.generateContent({
       model: "gemini-2.5-flash-preview-tts",
-      contents: [{ parts: [{ text: `Read this analysis text clearly in ${langMap[lang]}. Do not translate it back to English: ${text}` }] }],
+      contents: [{ parts: [{ text: `Read this analysis text clearly in ${langMap[lang]}. Read exactly what is written: ${text}` }] }],
       config: {
         responseModalities: [Modality.AUDIO],
         speechConfig: {
