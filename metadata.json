@@ -1,0 +1,8 @@
+
+{
+  "name": "VitaLens",
+  "description": "An end-to-end health companion for meal scanning, label analysis, and barcode tracking with full multilingual support and audio output.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

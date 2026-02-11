@@ -1,0 +1,38 @@
+
+import { TranslationDictionary } from './types';
+
+export const UI_STRINGS: TranslationDictionary = {
+  app_name: { en: 'VitaLens', es: 'VitaLens', hi: 'विटा-लेंस', fr: 'VitaLens', de: 'VitaLens', te: 'విటా-లెన్స్' },
+  welcome_title: { en: 'Welcome to VitaLens', es: 'Bienvenido a VitaLens', hi: 'विटा-लेंस में आपका स्वागत है', fr: 'Bienvenue sur VitaLens', de: 'Willkommen bei VitaLens', te: 'విటా-లెన్స్ కు స్వాగతం' },
+  welcome_subtitle: { en: 'Your personal nutrition assistant.', es: 'Tu asistente personal de nutrición.', hi: 'आपका व्यक्तिगत पोषण सहायक।', fr: 'Votre assistant nutritionnel personnel.', de: 'Ihr persönlicher Ernährungsassistent.', te: 'మీ వ్యక్తిగత పోషకాహార సహాయకుడు.' },
+  login_with_google: { en: 'Login with Google', es: 'Iniciar sesión con Google', hi: 'गूगल के साथ लॉगिन करें', fr: 'Connexion avec Google', de: 'Mit Google anmelden', te: 'గూగుల్ తో లాగిన్ అవ్వండి' },
+  meal_analyzer: { en: 'Meal Analyzer', es: 'Analizador de Comidas', hi: 'भोजन विश्लेषक', fr: 'Analyseur de Repas', de: 'Mahlzeiten-Analysator', te: 'భోజన విశ్లేషణ' },
+  barcode_scan: { en: 'Barcode Scan', es: 'Escaneo de Barcode', hi: 'बारकोड स्कैन', fr: 'Scan Code-barres', de: 'Barcode-Scan', te: 'బార్‌కోడ్ స్కాన్' },
+  my_goals: { en: 'My Goals', es: 'Mis Metas', hi: 'मेरे लक्ष्य', fr: 'Mes Objectifs', de: 'Meine Ziele', te: 'నా లక్ష్యాలు' },
+  smart_meal_analyzer: { en: 'Smart Meal Analyzer', es: 'Analizador Inteligente', hi: 'स्मार्ट भोजन विश्लेषक', fr: 'Analyseur Intelligent', de: 'Smart-Mahlzeit-Analysator', te: 'స్మార్ట్ భోజన విశ్లేషణ' },
+  snap_photo_feedback: { en: 'Snap a photo of your food for instant feedback.', es: 'Toma una foto para obtener comentarios al instante.', hi: 'त्वरित प्रतिक्रिया के लिए अपने भोजन की फोटो लें।', fr: 'Prenez une photo pour un retour instantané.', de: 'Machen Sie ein Foto für sofortiges Feedback.', te: 'తక్షణ అభిప్రాయం కోసం మీ ఆహారాన్ని ఫోటో తీయండి.' },
+  scan_your_meal: { en: 'Scan Your Meal', es: 'Escanear Tu Comida', hi: 'भोजन स्कैन करें', fr: 'Scanner Votre Repas', de: 'Mahlzeit scannen', te: 'మీ భోజనాన్ని స్కాన్ చేయండి' },
+  recommended_selection: { en: 'RECOMMENDED SELECTION', es: 'SELECCIÓN RECOMENDADA', hi: 'अनुशंसित चयन', fr: 'SÉLECTION RECOMMANDÉE', de: 'EMPFEHLUNG', te: 'సిఫార్సు చేయబడిన ఎంపిక' },
+  allergen_notice: { en: 'ALLERGEN NOTICE', es: 'AVISO DE ALÉRGENOS', hi: 'एलर्जी सूचना', fr: 'AVIS D\'ALLERGÈNE', de: 'ALLERGEN-HINWEIS', te: 'అలెర్జీ నోటీసు' },
+  adjust_weight: { en: 'ADJUST ESTIMATED WEIGHT', es: 'AJUSTAR PESO', hi: 'अनुमानित वजन समायोजित करें', fr: 'AJUSTER LE POIDS', de: 'GEWICHT ANPASSEN', te: 'అంచనా బరువును సర్దుబాటు చేయండి' },
+  total_grams: { en: 'TOTAL GRAMS', es: 'GRAMOS TOTALES', hi: 'कुल ग्राम', fr: 'GRAMMES TOTAUX', de: 'GRAMM GESAMT', te: 'మొత్తం గ్రాములు' },
+  macros: { en: 'MACROS (P/C/F)', es: 'MACROS (P/C/G)', hi: 'मैक्रोज़', fr: 'MACROS', de: 'MAKROS', te: 'మాక్రోలు' },
+  micronutrients: { en: 'MICRONUTRIENTS', es: 'MICRONUTRIENTES', hi: 'सूक्ष्म पोषक तत्व', fr: 'MICRONUTRIMENTS', de: 'MIKRONÄHRSTOFFE', te: 'సూక్ష్మ పోషకాలు' },
+  identified_items: { en: 'IDENTIFIED ITEMS', es: 'ARTÍCULOS IDENTIFICADOS', hi: 'पहचाने गए आइटम', fr: 'ARTICLES IDENTIFIÉS', de: 'IDENTIFIZIERTE POSTEN', te: 'గుర్తించబడిన అంశాలు' },
+  detailed_analysis: { en: 'DETAILED ANALYSIS', es: 'ANÁLISIS DETALLADO', hi: 'विस्तृत विश्लेषण', fr: 'ANALYSE DÉTAILLÉE', de: 'DETAILLIERTE ANALYSE', te: 'వివరమైన విశ్లేషణ' },
+  healthy_improvements: { en: 'HEALTHY IMPROVEMENTS', es: 'MEJORAS SALUDABLES', hi: 'स्वस्थ सुधार', fr: 'AMÉLIORATIONS SAINES', de: 'GESUNDE VERBESSERUNGEN', te: 'ఆరోగ్యకరమైన మెరుగుదలలు' },
+  portion_guidance: { en: 'PORTION GUIDANCE', es: 'GUÍA DE PORCIONES', hi: 'हिस्सा मार्गदर्शन', fr: 'GUIDE DES PORTIONS', de: 'PORTIONSHINWEISE', te: 'భాగం మార్గదర్శకత్వం' },
+  weight: { en: 'Weight', es: 'Peso', hi: 'वजन', fr: 'Poids', de: 'Gewicht', te: 'బరువు' },
+  calories: { en: 'Calories', es: 'Calorías', hi: 'कैलोरी', fr: 'Calories', de: 'Kalorien', te: 'కేలరీలు' },
+  analyzing: { en: 'Analyzing...', es: 'Analizando...', hi: 'विश्लेषण कर रहा है...', fr: 'Analyse...', de: 'Analyse...', te: 'విశ్లేషిస్తోంది...' },
+  listen: { en: 'Listen', es: 'Escuchar', hi: 'सुनें', fr: 'Écouter', de: 'Anhören', te: 'వినండి' },
+  history: { en: 'Recent Scans', es: 'Escaneos Recientes', hi: 'हाल के स्कैन', fr: 'Historique', de: 'Letzte Scans', te: 'ఇటీవలి స్కాన్లు' },
+  logout: { en: 'Logout', es: 'Cerrar Sesión', hi: 'लॉगआउट', fr: 'Déconnexion', de: 'Logout', te: 'లాగ్ అవుట్' },
+  body_metrics_title: { en: 'Your Body Metrics', es: 'Métricas Corporales', hi: 'आपके शरीर के माप', fr: 'Métriques Corporelles', de: 'Körpermaße', te: 'మీ శరీర కొలతలు' },
+  activity_level_title: { en: 'Your Activity Level', es: 'Nivel de Actividad', hi: 'आपका गतिविधि स्तर', fr: 'Niveau d\'Activité', de: 'Aktivitätsniveau', te: 'మీ కార్యాచరణ స్థాయి' },
+  health_conditions_title: { en: 'Health Conditions', es: 'Condiciones de Salud', hi: 'स्वास्थ्य स्थितियां', fr: 'Problèmes de Santé', de: 'Gesundheitszustand', te: 'ఆరోగ్య పరిస్థితులు' },
+  diet_allergies_title: { en: 'Diet & Allergies', es: 'Dieta y Alergias', hi: 'आहार और एलर्जी', fr: 'Régime et Allergies', de: 'Ernährung & Allergien', te: 'ఆహారం మరియు అలెర్జీలు' },
+  next: { en: 'Next', es: 'Siguiente', hi: 'अगला', fr: 'Suivant', de: 'Weiter', te: 'తదుపరి' },
+  back: { en: 'Back', es: 'Atrás', hi: 'पीछे', fr: 'Retour', de: 'Zurück', te: 'వెనుకకు' },
+  finish: { en: 'Finish', es: 'Finalizar', hi: 'समाप्त करें', fr: 'Terminer', de: 'Fertigstellen', te: 'పూర్తయింది' }
+};

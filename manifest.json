@@ -1,0 +1,22 @@
+
+{
+  "short_name": "VitaLens",
+  "name": "VitaLens - AI Health Companion",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3034/3034873.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3034/3034873.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "theme_color": "#10b981",
+  "description": "AI-powered meal scanning and nutrition assistant."
+}
